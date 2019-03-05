@@ -1,1 +1,0 @@
-A numerical semigroup is a pair \(S,+\) where S is a non-empty set \(a^b\)
